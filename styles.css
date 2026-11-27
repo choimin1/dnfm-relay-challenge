@@ -27,3 +27,26 @@
 .intent-summary>div{display:flex;flex-direction:column;gap:8px}.intent-summary small{font-size:11px;color:#b49ba1}.intent-summary strong{color:#f2d4a0;font-size:19px}.intent-summary>span{color:#947e6b;font-size:21px}.intent-summary p{flex-basis:100%;margin:2px 0 0;color:#c8bec9;line-height:1.9;font-size:14px}
 @media(max-width:900px){.assignment-brief{grid-template-columns:1fr}.intent-steps{grid-template-columns:1fr}.intent-steps article{padding:22px}.brief-heading,.brief-choice{padding:23px}}
 @media(max-width:650px){.intent-summary{padding:18px}.intent-summary>div{width:100%}.intent-summary>span{display:none}.brief-heading strong{font-size:16px}}
+
+/* AI disclosure and three-character relay rationale */
+.hero-ai-note{max-width:660px;margin:20px 0 26px;border-left:3px solid rgba(237,191,117,.75);padding:12px 17px;color:#e4d9da;background:rgba(15,12,23,.67);font-size:12px;line-height:1.9;word-break:keep-all}
+.hero-ai-note strong{color:#f1d098;margin-right:8px}
+.relay-benefit{margin:42px 0 34px;padding:34px 36px;border:1px solid rgba(230,190,110,.26);background:linear-gradient(140deg,rgba(41,33,49,.75),rgba(16,12,24,.92))}
+.relay-benefit-intro h3{font-size:clamp(24px,3vw,39px);line-height:1.45;margin:16px 0 20px;letter-spacing:-.04em;word-break:keep-all}
+.relay-benefit-intro h3 em{color:#e9bb7d}
+.relay-benefit-intro p{font-size:15px;line-height:2;color:#d9ccd3;max-width:990px;word-break:keep-all}
+.relay-benefit-intro strong,.relay-story b,.relay-example b{color:#f0d2a0}
+.relay-benefit-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0}
+.relay-benefit-card{padding:25px 27px;background:#18131f;border:1px solid rgba(213,187,141,.17)}
+.relay-benefit-card.accent{border-color:rgba(220,171,81,.55);background:linear-gradient(130deg,rgba(89,57,31,.28),#18131f)}
+.relay-benefit-card small,.relay-example-head span,.relay-story span{display:block;color:#c7a273;font-size:11px;font-weight:700;letter-spacing:.07em;margin-bottom:12px}
+.relay-benefit-card strong{display:block;color:white;font-size:clamp(18px,2vw,25px);line-height:1.5}
+.relay-benefit-card strong span{color:#f4cd92}
+.relay-benefit-card p,.relay-example p,.relay-story p{color:#cfc2ce;line-height:1.9;font-size:14px;word-break:keep-all}
+.relay-example,.relay-story{padding:24px 26px;border-top:1px solid rgba(221,177,104,.20)}
+.relay-example-head strong{font-size:19px;line-height:1.55;display:block;color:#f7e5c9}
+.relay-example-visual{display:flex;gap:15px;align-items:center;margin:18px 0;flex-wrap:wrap}
+.relay-example-visual span{flex:1;padding:15px 20px;min-width:190px;border:1px solid rgba(224,174,91,.27);background:#17111e;text-align:center;color:#e8d8d7;font-weight:700}
+.relay-example-visual b{font-size:22px}
+.relay-story{border-bottom:1px solid rgba(221,177,104,.20)}
+@media(max-width:700px){.relay-benefit{padding:23px 18px}.relay-benefit-grid{grid-template-columns:1fr}.relay-example,.relay-story{padding:21px 10px}.relay-example-visual span{min-width:100%;flex:none}.relay-example-visual b{width:100%;text-align:center;transform:rotate(90deg)}}
