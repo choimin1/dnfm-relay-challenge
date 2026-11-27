@@ -7,3 +7,23 @@
 .showcase img { width:100%; height:auto; object-fit:contain; }
 .fight-gallery img { width:100%; height:auto; max-height:700px; object-fit:contain; }
 @media(max-width:650px){.gates-triptych img {height:200px;object-fit:contain;}}
+
+/* 00 / NEOPLE PLAYER ASSIGNMENT */
+.assignment-section{background:radial-gradient(ellipse at 88% 12%,rgba(124,82,165,.14),transparent 40%),#0f0c16}
+.assignment-brief{display:grid;grid-template-columns:1.55fr 1fr;gap:20px;margin:36px 0 60px}
+.brief-heading,.brief-choice{border:1px solid var(--line);padding:30px 34px;background:rgba(30,24,40,.74);border-radius:3px}
+.brief-heading span,.brief-choice span,.intent-steps article>span{display:block;color:#cda961;font-size:11px;letter-spacing:.12em;font-weight:800;margin-bottom:17px}
+.brief-heading strong{display:block;font-size:clamp(16px,1.6vw,21px);line-height:1.95;word-break:keep-all}
+.brief-choice{border-color:rgba(222,177,95,.43);background:linear-gradient(140deg,rgba(95,69,37,.26),rgba(30,24,40,.85))}
+.brief-choice b{display:block;font-size:clamp(30px,3.8vw,54px);font-family:'Noto Serif KR',serif;color:#f1d3a0;margin-bottom:10px}
+.brief-choice p{color:#d3c8ce;line-height:1.9;margin:0;font-size:14px}
+.intent-head{margin:20px 0 24px}.intent-head h3{font-size:clamp(22px,2.7vw,34px);line-height:1.45;letter-spacing:-.045em;margin:10px 0}
+.intent-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.intent-steps article{background:rgba(29,22,38,.88);border:1px solid rgba(214,179,104,.20);padding:27px 26px 29px;min-width:0}
+.intent-steps article h4{font-size:20px;line-height:1.4;margin:0 0 18px}
+.intent-steps article p{color:#c5bac5;font-size:14px;line-height:2;word-break:keep-all;margin:0}
+.intent-steps article b{color:#f1d9aa}
+.intent-summary{margin:22px 0 18px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;border:1px solid var(--line);padding:24px 30px;background:rgba(15,11,23,.8)}
+.intent-summary>div{display:flex;flex-direction:column;gap:8px}.intent-summary small{font-size:11px;color:#b49ba1}.intent-summary strong{color:#f2d4a0;font-size:19px}.intent-summary>span{color:#947e6b;font-size:21px}.intent-summary p{flex-basis:100%;margin:2px 0 0;color:#c8bec9;line-height:1.9;font-size:14px}
+@media(max-width:900px){.assignment-brief{grid-template-columns:1fr}.intent-steps{grid-template-columns:1fr}.intent-steps article{padding:22px}.brief-heading,.brief-choice{padding:23px}}
+@media(max-width:650px){.intent-summary{padding:18px}.intent-summary>div{width:100%}.intent-summary>span{display:none}.brief-heading strong{font-size:16px}}

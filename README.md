@@ -1,8 +1,16 @@
-# 모험단 릴레이 도전 | GitHub Pages
+# [네오플레이어] 모바일 던전앤파이터 던전 콘텐츠 기획 과제
 
-1. ZIP 압축 해제
-2. 이 폴더 내 파일(`index.html`, `script.js`, `styles.css`, `assets/`, `Relay_Dungeon_Proposal_10p.pdf`)을 GitHub 저장소 루트에 모두 업로드
-3. 저장소 Settings > Pages > Deploy from a branch > main / (root)
-4. Actions에서 pages build and deployment 완료 확인 후 사이트에서 Ctrl+Shift+R
+**선택 주제: 던전 콘텐츠**  
+**신규 콘텐츠: 모험단 릴레이 도전**
 
-2026-11-27: 1관문/2관문 인게임 이미지 수정, 이미지 파일명을 `plantfight_v2.webp`, `firefight_v2.webp`로 변경해 과거 이미지 캐시 회피.
+본 저장소는 채용 과제용 비공식 신규 던전 콘텐츠 상세 기획안입니다.
+
+- `index.html`: GitHub Pages 전체 상세 기획
+- `Relay_Dungeon_Proposal_10p.pdf`: 10페이지 핵심 요약 제출용 PDF
+- `assets/`: 콘셉트 원화 및 인게임 합성 이미지
+
+**기획 의도:** 던파모바일 2.0 이후의 라이트한 업데이트 방향을 해석하고, 피로도 60 콘텐츠 이용 후 남는 피로도 40을 더 재미있는 전투로 사용할 수 있도록 기존 파밍 보상과 연계한 신규 주간 던전을 제안합니다.
+
+https://choimin1.github.io/dnfm-relay-challenge/
+
+※ NEOPLE/NEXON 공식 기획·출시 콘텐츠가 아닙니다.
