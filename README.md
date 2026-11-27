@@ -1,11 +1,18 @@
-# 모험단 릴레이 도전 | GitHub Pages
+# 모험단 릴레이 도전 | [네오플레이어] 모바일 던전앤파이터 게임 콘텐츠 기획 과제
 
-1. ZIP 압축 해제
-2. 이 폴더 내 파일(`index.html`, `script.js`, `styles.css`, `assets/`, `Relay_Dungeon_Proposal_10p.pdf`)을 GitHub 저장소 루트에 모두 업로드
-3. 저장소 Settings > Pages > Deploy from a branch > main / (root)
-4. Actions에서 pages build and deployment 완료 확인 후 사이트에서 Ctrl+Shift+R
+던전앤파이터 모바일 2.0 업데이트의 라이트한 플레이 방향과 피로도 60+40 조합에서 착안한 신규 던전 콘텐츠 상세 기획안입니다.
 
-2026-11-27: 1관문/2관문 인게임 이미지 수정, 이미지 파일명을 `plantfight_v2.webp`, `firefight_v2.webp`로 변경해 과거 이미지 캐시 회피.
+- **선택 주제:** 던전 콘텐츠
+- **핵심 구조:** 3캐릭터가 각자 1개 관문을 순차 공략, 캐릭터당 피로도 40 소모
+- **주간 제한:** 캐릭터당 주간 1회 클리어 (15캐릭터라면 5팀으로 5회 플레이 가능)
+- **운영 방향:** 기존 파밍 보상과 전투 콘텐츠의 선택지 확장, 반복 진입 부담 완화
+- **웹:** `index.html`이 시작 파일이며 `assets/`, `styles.css`, `script.js`가 같은 위치에 있어야 합니다.
 
+## 공개 사이트
+https://choimin1.github.io/dnfm-relay-challenge/
 
-이번 수정: 3캐릭터 릴레이 방식의 설계 장점 및 15→5 구조 예시(주간 1회 제한과 구분), 기본 공격 문구 일치, 상단 AI 시각 자료 고지, 기존 팬 기반 문구 정리. PDF는 기존 10페이지 버전 그대로 포함하며 이번 웹 본문 수정은 PDF에 아직 반영하지 않음.
+## 이미지와 PDF 안내
+보스 원화와 일부 인게임 시안은 콘텐츠 이해를 위한 생성형 AI 기반 가상 이미지이며 실제 구현 화면이 아닙니다. 포함된 `Relay_Dungeon_Proposal_10p.pdf`는 **기존 10페이지 초안**으로, 최종 운영 규칙 정정 및 검증 내용은 웹 본문을 우선합니다. 최종 PDF는 추후 별도로 편집 예정입니다.
+
+## GitHub Pages 배포
+저장소 최상위에 파일과 `assets/` 폴더를 업로드하고 Settings → Pages → Deploy from a branch → main → /(root) 설정 후 배포합니다.

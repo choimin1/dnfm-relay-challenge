@@ -50,3 +50,19 @@
 .relay-example-visual b{font-size:22px}
 .relay-story{border-bottom:1px solid rgba(221,177,104,.20)}
 @media(max-width:700px){.relay-benefit{padding:23px 18px}.relay-benefit-grid{grid-template-columns:1fr}.relay-example,.relay-story{padding:21px 10px}.relay-example-visual span{min-width:100%;flex:none}.relay-example-visual b{width:100%;text-align:center;transform:rotate(90deg)}}
+
+/* Final approved section: expected impact & validation */
+.impact-validation{margin:34px 0 55px}
+.impact-heading{margin:20px 0 23px}
+.impact-heading h3{font-size:clamp(23px,2.8vw,34px);line-height:1.5;margin:10px 0 0;word-break:keep-all}
+.impact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 45px}
+.impact-grid article{min-width:0;padding:27px 25px;border:1px solid rgba(209,168,100,.22);background:rgba(32,26,39,.8)}
+.impact-grid article span{color:#deb879;font-size:11px;font-weight:700;letter-spacing:.055em}
+.impact-grid article h4{font-size:19px;line-height:1.5;margin:17px 0 14px;word-break:keep-all}
+.impact-grid article p{font-size:14px;line-height:1.9;color:#d3c8d0;word-break:keep-all}
+.validation-heading{margin-top:34px}
+.validation-table{width:100%;min-width:720px;border-collapse:collapse}
+.validation-table th:first-child,.validation-table td:first-child{min-width:170px}
+.validation-table td{line-height:1.7;vertical-align:top}
+.impact-footnote{margin-top:20px;line-height:1.85}
+@media(max-width:900px){.impact-grid{grid-template-columns:1fr}.impact-grid article{padding:23px 21px}}
