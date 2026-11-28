@@ -66,3 +66,18 @@
 .validation-table td{line-height:1.7;vertical-align:top}
 .impact-footnote{margin-top:20px;line-height:1.85}
 @media(max-width:900px){.impact-grid{grid-template-columns:1fr}.impact-grid article{padding:23px 21px}}
+
+/* Design decision process: history of the actual concept */
+.decision-process{margin:48px 0 44px;padding:36px;border:1px solid rgba(214,178,112,.32);background:linear-gradient(130deg,rgba(29,23,39,.92),rgba(19,15,28,.92))}
+.decision-process-heading h3{font-size:clamp(24px,3vw,38px);line-height:1.4;letter-spacing:-.035em;margin:15px 0}
+.decision-process-heading h3 em{color:#efc38f;font-style:normal}
+.decision-process-heading p,.decision-process-note{color:#d4c8d2;line-height:1.85;font-size:14px;word-break:keep-all}
+.decision-process-steps{list-style:none;counter-reset:none;margin:26px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.decision-process-steps li{padding:24px;border:1px solid rgba(218,175,104,.2);background:rgba(19,15,25,.9);min-width:0}
+.decision-process-steps .decision-step-final{border-color:rgba(228,182,108,.62);background:linear-gradient(140deg,rgba(95,62,31,.28),rgba(21,15,26,.95))}
+.decision-step-no{font-size:11px;letter-spacing:.08em;color:#e1b47c;font-weight:700}
+.decision-process-steps h4{font-size:18px;line-height:1.5;margin:12px 0;color:#f8e7d4;word-break:keep-all}
+.decision-process-steps p{font-size:14px;line-height:1.85;color:#d4c8d2;word-break:keep-all}
+.decision-process-note{border-top:1px solid rgba(214,178,112,.2);padding-top:20px;margin-top:22px}
+.decision-process-note strong{color:#edca97}
+@media(max-width:760px){.decision-process{padding:24px 18px}.decision-process-steps{grid-template-columns:1fr}.decision-process-steps li{padding:21px}}
