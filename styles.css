@@ -109,3 +109,22 @@
 .relay-transition-steps>span{color:#bc995f}
 .relay-transition-note{padding-top:17px;border-top:1px solid rgba(214,178,112,.2)}
 @media(max-width:760px){.relay-experience{padding:24px 18px}.relay-flow-track{flex-direction:column}.relay-flow-arrow{transform:rotate(90deg)}.relay-transition{padding:20px 13px}.relay-transition-grid{grid-template-columns:1fr}.relay-transition-grid article{padding:20px}.relay-transition-steps{flex-direction:column;align-items:stretch;text-align:center}.relay-transition-steps>span{transform:rotate(90deg)}.relay-transition-steps b{display:block}}
+
+/* 05 / BATTLE RHYTHM — HP-triggered mechanic layout */
+.rhythm-flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-top:20px}
+.rhythm-phase{display:flex;flex-direction:column;gap:10px;min-height:139px;padding:16px 12px;background:#24202f;border:1px solid #3c3548;justify-content:center;text-align:center}
+.rhythm-phase small{font-size:11px;color:#d9bc85;font-weight:700;letter-spacing:.03em}
+.rhythm-phase strong{font-size:15px;color:#f5ecdc}
+.rhythm-phase span{font-size:11px;line-height:1.6;color:#c3b5c8}
+.rhythm-phase.emphasis{border-color:#b38b55;background:linear-gradient(145deg,#3b2b2c,#231e2c)}
+.rhythm-phase.emphasis strong{color:#f0c785}
+.rhythm-footnote{margin-top:16px;font-size:12px;color:#a89ba9;line-height:1.8}
+.rhythm-gimmicks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:25px 0}
+.rhythm-gimmicks article{background:#1d1825;border:1px solid #3c3343;padding:23px 22px}
+.rhythm-card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#d8b77d;font-size:11px;font-weight:700;letter-spacing:.07em}
+.rhythm-card-head b{border:1px solid #7f634b;padding:4px 8px;font-size:12px;color:#f0d0a1}
+.rhythm-gimmicks h3{font-size:21px;margin:16px 0 10px}
+.rhythm-gimmicks p{font-size:13px;line-height:1.8;color:#bdb2c1;margin:9px 0}
+.rhythm-gimmicks p strong{color:#e9bd9a}
+@media(max-width:850px){.rhythm-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.rhythm-gimmicks{grid-template-columns:1fr}}
+@media(max-width:520px){.rhythm-flow{grid-template-columns:1fr}.rhythm-phase{min-height:90px}.rhythm-gimmicks article{padding:18px}.stats strong{font-size:24px}}
